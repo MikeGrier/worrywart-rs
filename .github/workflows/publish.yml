@@ -25,7 +25,7 @@ jobs:
     # environment, so the job must opt into that environment to read it.
     environment: crates-io
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
 
       - uses: dtolnay/rust-toolchain@stable
 
